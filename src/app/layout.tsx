@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Providers } from "./providers";
 import "@/styles/globals.css";
 
 export const metadata = {
@@ -30,7 +31,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
       </head>
       <body className="font-sans antialiased bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100">
-        {children}
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
